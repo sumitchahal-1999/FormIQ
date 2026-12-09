@@ -1,0 +1,39 @@
+{
+  "template_name": "customer_form",
+  "pdf_filename": "New Doc 07-08-2026 11.41.pdf",
+  "reference_points": {
+    "A": {
+      "page": 1,
+      "x": 0.048622,
+      "y": 0.021309
+    },
+    "B": {
+      "page": 1,
+      "x": 0.951205,
+      "y": 0.01779
+    },
+    "C": {
+      "page": 1,
+      "x": 0.953695,
+      "y": 0.948066
+    }
+  },
+  "fields": [
+    {
+      "name": "coust_id",
+      "page": 1,
+      "x": 0.268285,
+      "y": 0.140172,
+      "width": 0.417194,
+      "height": 0.01955
+    },
+    {
+      "name": "fdrno",
+      "page": 1,
+      "x": 0.345748,
+      "y": 0.160504,
+      "width": 0.340838,
+      "height": 0.01955
+    }
+  ]
+}
